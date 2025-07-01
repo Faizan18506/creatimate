@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "632697090832",
+    "firebase_url": "https://kend-ai-default-rtdb.firebaseio.com",
+    "project_id": "kend-ai",
+    "storage_bucket": "kend-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632697090832:android:a62c491b4034866873eb95",
+        "android_client_info": {
+          "package_name": "com.ahelps.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "632697090832-4surtqq84k3urk66vikt7trqq8ml69kk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvRIe4P27M3d0JCqZj-mIwgf29fyLdDUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "632697090832-4surtqq84k3urk66vikt7trqq8ml69kk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632697090832:android:831dec7d5526a02173eb95",
+        "android_client_info": {
+          "package_name": "com.kendai.creatimate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "632697090832-i9niubqd2v52qqbggibil3t3fjpkm32t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kendai.creatimate",
+            "certificate_hash": "5e0a1203203a2e03db8c10059e5f88714c634dfe"
+          }
+        },
+        {
+          "client_id": "632697090832-4surtqq84k3urk66vikt7trqq8ml69kk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvRIe4P27M3d0JCqZj-mIwgf29fyLdDUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "632697090832-4surtqq84k3urk66vikt7trqq8ml69kk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

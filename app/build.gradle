@@ -1,0 +1,129 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'  // Keep this one
+    id 'kotlin-kapt'
+    // id 'kotlin-android'  // Remove this line
+    id 'com.google.dagger.hilt.android'
+    id 'com.google.gms.google-services'
+    id 'com.google.firebase.crashlytics'
+    id 'kotlin-parcelize'
+}
+android {
+    namespace = 'com.ahelps.app'
+    compileSdk = 35
+
+
+    defaultConfig {
+        applicationId = "com.ahelps.app"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0.0"
+
+        multiDexEnabled = true
+        buildConfigField 'String', 'apiAuthenticationOne', '"Bearer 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"'
+        buildConfigField 'String', 'apiAuthenticationTwo', '"Bearer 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"'
+//        buildConfigField 'String', 'apiAuthenticationOne', '"Bearer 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"'
+//        buildConfigField 'String', 'apiAuthenticationTwo', '"Bearer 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"'
+        buildConfigField 'String', 'apiAuthenticationThree', '"Bearer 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"'
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        debug{
+            resValue "string", "splash_interstitial", "ca-app-pub-3940256099942544/1033173712"
+            resValue "string", "normal_interstitial", "ca-app-pub-3940256099942544/1033173712"
+            resValue "string", "native_all", "ca-app-pub-3940256099942544/2247696110"
+            resValue "string", "banner_all", "ca-app-pub-3940256099942544/6300978111"
+        }
+        release {
+            resValue "string", "splash_interstitial", "ca-app-pub-4628045495959607/3996390333"
+            resValue "string", "normal_interstitial", "ca-app-pub-4628045495959607/3996390333"
+            resValue "string", "native_all", "ca-app-pub-4628045495959607/1533878521"
+            resValue "string", "banner_all", "ca-app-pub-4628045495959607/8127207037"
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+    lintOptions {
+        checkReleaseBuilds = false
+        // Or, if you prefer, you can continue to check for errors in release builds,
+        // but continue the build even when errors are found:
+        abortOnError = false
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
+}
+
+dependencies {
+
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.lifecycle:lifecycle-process:2.6.2'
+    implementation 'com.github.Funsol-Projects:Funsol-Billing-Helper:v1.0.8'
+    // Navigation
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.8.2'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.8.2'
+    //download library
+//    implementation 'com.liulishuo.filedownloader:library:1.7.7'
+    // SDP screen size
+    implementation 'com.intuit.sdp:sdp-android:1.1.0'
+
+    // Retrofit
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:okhttp:5.0.0-alpha.9'
+    implementation 'com.squareup.okhttp3:logging-interceptor:5.0.0-alpha.9'
+
+    //shimmer
+    implementation 'com.facebook.shimmer:shimmer:0.5.0'
+    // Glide
+    implementation 'com.github.bumptech.glide:glide:4.15.1'
+    implementation 'com.google.firebase:firebase-config-ktx:22.0.0'
+//    implementation 'com.google.android.play:core-ktx:1.10.3'
+    implementation("com.google.android.play:app-update-ktx:2.1.0")
+    implementation 'com.android.billingclient:billing-ktx:7.1.1'
+    implementation 'com.google.firebase:firebase-database:21.0.0'
+
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.15.1'
+    //ads
+//    implementation 'com.google.android.gms:play-services-ads:21.4.0'
+    // Hilt
+    implementation "com.google.dagger:hilt-android:2.50"
+    kapt "com.google.dagger:hilt-android-testing:2.50"
+    kapt "com.google.dagger:hilt-compiler:2.50"
+//    kapt "com.google.dagger:hilt-android-compiler:2.48"
+    implementation 'androidx.test:core-ktx:1.6.1'
+
+    // Room
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+    kapt "androidx.room:room-compiler:2.6.1"
+
+    // Lottie Animation
+    implementation 'com.airbnb.android:lottie:5.2.0'
+
+    implementation platform('com.google.firebase:firebase-bom:33.4.0')
+    implementation 'com.google.firebase:firebase-crashlytics'
+    implementation 'com.google.firebase:firebase-analytics'
+
+//    implementation 'com.android.support:multidex:2.0.1'
+}

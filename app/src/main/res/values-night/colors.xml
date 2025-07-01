@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#0A272D</color>
+    <color name="purple_700">#0A272D</color>
+    <color name="teal_200">#0A272D</color>
+    <color name="teal_700">#0A272D</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="textColor">#FFFFFF</color>
+    <color name="primaryColor">#3718B79F</color>
+    <color name="container">#1CFFFFFF</color>
+    <color name="backgroundColor">#0F1314</color>
+    <color name="buttonColor">#18B79F</color>
+    <color name="textLightColor">#99FFFFFF</color>
+    <color name="editTextBackgroundColor">#0B4339</color>
+    <color name="editTextColor">#082C24</color>
+    <color name="toolBarBackgroundColor">#082C24</color>
+    <color name="bg">#474646</color>
+
+    <color name="receiver_text_color">#2F2F2F</color>
+    <color name="receiver_bg_color">#7CA5A8A8</color>
+    <color name="sender_text_color">#12604D</color>
+    <color name="sender_icon_color">#2F2F2F</color>
+    <color name="limit_color">#651F8A70</color>
+
+    <color name="viewLineColor">#1AFFFFFF</color>
+    <color name="redColor">#DA0707</color>
+    <color name="chipBackgroundColor">#1D2B33</color>
+
+    <color name="gray">#999999</color>
+
+    <color name="shortcut_bg">#2F2F2F</color>
+    <color name="lightGray">#7C5E5F5F</color>
+    <color name="receiverIconColor">#FFFFFF</color>
+
+    <color name="tone_chip_bg">#2F2F2F</color>
+</resources>

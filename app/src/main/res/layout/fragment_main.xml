@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    android:orientation="vertical"
+    android:weightSum="1"
+    tools:context=".ui.MainFragment">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:background="@color/toolBarBackgroundColor"
+        android:elevation="-1dp"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvMainTitle"
+        style="@style/textStyle"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_45sdp"
+        android:background="@color/toolBarBackgroundColor"
+        android:elevation="2dp"
+        android:ellipsize="marquee"
+        android:gravity="center_vertical|start"
+        android:layoutDirection="locale"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:paddingHorizontal="@dimen/_10sdp"
+        android:singleLine="true"
+        android:text="@string/app_name"
+        android:textAlignment="viewStart"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/imagesLeftTv"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:titleTextColor="@color/textColor" />
+
+    <ImageView
+        android:id="@+id/ivMainPremium"
+        style="@style/textStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_25sdp"
+        android:elevation="2dp"
+        android:src="@drawable/pro_icon"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMainTitle"
+        app:layout_constraintEnd_toStartOf="@+id/ivMainMore"
+        app:layout_constraintTop_toTopOf="@+id/tvMainTitle" />
+
+    <ImageView
+        android:id="@+id/ivMainMore"
+        android:layout_width="@dimen/_45sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:contentDescription="@string/app_name"
+        android:elevation="2dp"
+        android:padding="@dimen/_10sdp"
+        android:src="@drawable/settings"
+        android:visibility="visible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/textColor" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/redIcon"
+        android:visibility="gone"
+        android:layout_width="@dimen/_8sdp"
+        android:layout_height="@dimen/_8sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:src="@color/redColor"
+        app:layout_constraintEnd_toEndOf="@+id/ivMainMore"
+        app:layout_constraintTop_toTopOf="@+id/ivMainMore"
+        app:roundPercent="1" />
+
+    <TextView
+        android:id="@+id/imagesLeftTv"
+        style="@style/textStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/round_app_20_corner"
+        android:backgroundTint="@color/buttonColor"
+        android:drawablePadding="@dimen/_5sdp"
+        android:elevation="2dp"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_12sdp"
+        android:paddingVertical="@dimen/_7sdp"
+        android:text=""
+        android:textColor="@color/white"
+        android:textSize="@dimen/_10sdp"
+        android:textStyle="bold"
+        android:visibility="visible"
+        app:drawableStartCompat="@drawable/gift"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMainTitle"
+        app:layout_constraintEnd_toStartOf="@+id/ivMainPremium"
+        app:layout_constraintTop_toTopOf="@+id/tvMainTitle"
+        app:titleTextColor="@color/textColor" />
+
+
+    <FrameLayout
+        android:id="@+id/fragmentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="@dimen/_2sdp"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayoutHome"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvMainTitle" />
+
+    <FrameLayout
+        android:id="@+id/linearLayoutHome"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:background="@drawable/border_home_premium"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNavigation">
+
+        <LinearLayout
+            android:id="@+id/chatHome"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="@dimen/_2sdp"
+            android:weightSum="1">
+
+            <ImageView
+                android:id="@+id/ivHomeMic"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_marginTop="@dimen/_2sdp"
+                android:layout_weight="0.13"
+                android:contentDescription="@string/app_name"
+                android:padding="@dimen/_6sdp"
+                android:src="@drawable/mic"
+                app:tint="@color/buttonColor" />
+
+            <TextView
+                android:id="@+id/etHome"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="0.72"
+                android:background="@drawable/round_app_10_corner"
+                android:backgroundTint="@android:color/transparent"
+                android:ellipsize="end"
+                android:gravity="start|center_vertical"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingHorizontal="@dimen/_15sdp"
+                android:paddingVertical="@dimen/_7sdp"
+                android:text="@string/ask_me"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_11sdp"
+                android:textStyle="bold"
+                app:fontFamily="@font/poppins_regular" />
+
+
+            <ImageView
+                android:id="@+id/ivHomeSubmit"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="0.15"
+                android:background="@drawable/send_btn_bg_round"
+                android:contentDescription="@string/app_name"
+                android:elevation="2dp"
+                android:padding="@dimen/_8sdp"
+                android:src="@drawable/send"
+                app:tint="@color/buttonColor" />
+
+
+        </LinearLayout>
+    </FrameLayout>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:background="@color/toolBarBackgroundColor"
+        android:theme="@style/bottomNavigationTheme"
+        app:itemIconTint="@drawable/bottom_nav_text_color"
+        app:itemRippleColor="@android:color/transparent"
+        app:itemTextAppearanceActive="@style/BottomNavigationViewTextStyle_Active"
+        app:itemTextAppearanceInactive="@style/BottomNavigationViewTextStyle_UnActive"
+        app:itemTextColor="@drawable/bottom_nav_text_color"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

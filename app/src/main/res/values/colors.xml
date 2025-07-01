@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#E2F1F5</color>
+    <color name="purple_700">#E2F1F5</color>
+    <color name="teal_200">#E2F1F5</color>
+    <color name="teal_700">#E2F1F5</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="shader_bottom">#C0D7D2</color>
+
+    <color name="bg">#474646</color>
+    <color name="textColor">#000000</color>
+    <color name="primaryColor">#E2F1EE</color>
+    <color name="backgroundColor">#FBFBFB</color>
+    <color name="buttonColor">#1F8A70</color>
+    <color name="textLightColor">#99000000</color>
+    <color name="editTextBackgroundColor">#C8DDD8</color>
+    <color name="editTextColor">#E2F1EE</color>
+
+    <color name="receiver_text_color">#A8DCCF</color>
+    <color name="receiver_bg_color">#361F8A70</color>
+    <color name="sender_text_color">#E2EEEB</color>
+
+    <color name="sender_icon_color">#321F8A70</color>
+    <color name="limit_color">#651F8A70</color>
+    <color name="shortcut_bg">#E2F1EE</color>
+
+    <color name="toolBarBackgroundColor">#FFFFFF</color>
+    <color name="viewLineColor">#1A000000</color>
+    <color name="redColor">#DA0707</color>
+    <color name="chipBackgroundColor">#E2F1F5</color>
+    <color name="gray">#A5444444</color>
+    <color name="container">#1CFFFFFF</color>
+    <color name="darkGray">#999999</color>
+    <color name="image_premium_card">#330197</color>
+    <color name="image_premium_card_selected">#0EBCBD</color>
+    <color name="premium_selected">#FAD763</color>
+    <color name="premium_bg">#132322</color>
+    <color name="lightGray">#7CDFE1E1</color>
+    <color name="receiverIconColor">#666666</color>
+
+    <color name="app_green">#1F8A70</color>
+
+    <color name="tone_chip_bg">#E2F1F5</color>
+</resources>

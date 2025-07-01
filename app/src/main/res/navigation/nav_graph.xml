@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.ahelps.app.ui.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" />
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.ahelps.app.ui.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main" >
+        <action
+            android:id="@+id/action_mainFragment_to_chatFragment"
+            app:destination="@id/chatFragment"
+            app:enterAnim="@anim/nav_frags_zoom_out"
+            app:exitAnim="@anim/come_out_screen"
+            app:popEnterAnim="@anim/go_in_screen"
+            app:popExitAnim="@anim/nav_frags_zoom_in"/>
+        <action
+            android:id="@+id/action_mainFragment_to_artResultFragment"
+            app:destination="@id/artResultFragment"
+            app:enterAnim="@anim/nav_frags_zoom_out"
+            app:exitAnim="@anim/come_out_screen"
+            app:popEnterAnim="@anim/go_in_screen"
+            app:popExitAnim="@anim/nav_frags_zoom_in"/>
+        <action
+            android:id="@+id/action_mainFragment_to_premiumFragment"
+            app:destination="@id/premiumFragment"
+            app:enterAnim="@anim/nav_frags_zoom_out"
+            app:exitAnim="@anim/come_out_screen"
+            app:popEnterAnim="@anim/go_in_screen"
+            app:popExitAnim="@anim/nav_frags_zoom_in"/>
+        <action
+            android:id="@+id/action_mainFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/nav_frags_zoom_out"
+            app:exitAnim="@anim/come_out_screen"
+            app:popEnterAnim="@anim/go_in_screen"
+            app:popExitAnim="@anim/nav_frags_zoom_in"/>
+    </fragment>
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.ahelps.app.ui.SettingsFragment"
+        android:label="fragment_settings"
+        tools:layout="@layout/fragment_settings" >
+        <action
+            android:id="@+id/action_settingsFragment_to_languagesFragment"
+            app:destination="@id/languagesFragment"
+            app:enterAnim="@anim/nav_frags_zoom_out"
+            app:exitAnim="@anim/come_out_screen"
+            app:popEnterAnim="@anim/go_in_screen"
+            app:popExitAnim="@anim/nav_frags_zoom_in"/>
+    </fragment>
+    <fragment
+        android:id="@+id/premiumFragment"
+        android:name="com.ahelps.app.ui.PremiumFragment"
+        android:label="fragment_premium"
+        tools:layout="@layout/fragment_premium" />
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.ahelps.app.ui.ChattingFragment"
+        android:label="fragment_chat"
+        tools:layout="@layout/fragment_chat" />
+    <fragment
+        android:id="@+id/artResultFragment"
+        android:name="com.ahelps.app.ui.ArtShowFragment"
+        android:label="fragment_art_result"
+        tools:layout="@layout/fragment_art_result" />
+    <fragment
+        android:id="@+id/languagesFragment"
+        android:name="com.ahelps.app.ui.LanguagesFragment"
+        android:label="fragment_language"
+        tools:layout="@layout/fragment_language" />
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.ahelps.app.ui.HistoryFragment"
+        android:label="fragment_history"
+        tools:layout="@layout/fragment_history" />
+</navigation>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context=".ui.ArtShowFragment">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottie"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        android:background="@color/backgroundColor"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_autoPlay="true"
+        app:lottie_colorFilter="@color/buttonColor"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/l3"
+        app:lottie_speed="1.5" />
+
+
+    <TextView
+        android:id="@+id/placeHolderText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:text="@string/generating_ai_image"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_11sdp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@+id/loader" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/loader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="visible"
+        app:constraint_referenced_ids="lottie,placeHolderText" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/allViews"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="resultImg,ivMainPremium,saveBtn,promptEt,promptRefT,generateBtn" />
+
+    <TextView
+        android:id="@+id/tvMainTitle"
+        style="@style/textStyle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_45sdp"
+        android:background="@color/toolBarBackgroundColor"
+        android:elevation="2dp"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:layoutDirection="locale"
+        android:maxLines="1"
+        android:paddingStart="@dimen/_15sdp"
+        android:paddingEnd="@dimen/_150sdp"
+        android:text="@string/art_result"
+        android:textAlignment="viewStart"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:titleTextColor="@color/textColor" />
+
+    <ImageView
+        android:id="@+id/ivMainPremium"
+        style="@style/textStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_25sdp"
+        android:elevation="2dp"
+        android:src="@drawable/pro_icon"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMainTitle"
+        app:layout_constraintEnd_toStartOf="@+id/saveBtn"
+        app:layout_constraintTop_toTopOf="@+id/tvMainTitle" />
+
+    <TextView
+        android:id="@+id/saveBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:background="@drawable/round_app_20_corner"
+        android:backgroundTint="@color/buttonColor"
+        android:contentDescription="@string/app_name"
+        android:drawableStart="@drawable/download_ic"
+        android:drawablePadding="@dimen/_5sdp"
+        android:elevation="2dp"
+        android:gravity="center"
+        android:paddingHorizontal="@dimen/_15sdp"
+        android:paddingVertical="@dimen/_4sdp"
+        android:text="@string/save"
+        android:textColor="@color/white"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMainTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/resultImg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintHeight_percent="0.5"
+        app:layout_constraintTop_toBottomOf="@+id/tvMainTitle"
+        app:roundPercent="0.1" />
+
+
+    <EditText
+        android:id="@+id/promptEt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:background="@drawable/border_shortcut"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="start"
+        android:hint="@string/enter_prompt"
+        android:includeFontPadding="false"
+        android:inputType="textMultiLine"
+        android:maxHeight="@dimen/_90sdp"
+        android:minHeight="@dimen/_65sdp"
+        android:padding="@dimen/_10sdp"
+        android:text=""
+        android:textColor="@color/textColor"
+        android:textColorHint="@color/gray"
+        android:textCursorDrawable="@null"
+        android:textSize="@dimen/_11sdp"
+        app:layout_constraintTop_toBottomOf="@+id/promptRefT" />
+
+
+    <TextView
+        android:id="@+id/promptRefT"
+        style="@style/textStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:text="@string/edit_prompt"
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/resultImg" />
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/generateBtn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_18sdp"
+        app:cardBackgroundColor="@color/buttonColor"
+        app:cardCornerRadius="@dimen/_10sdp"
+        app:cardElevation="@dimen/_2sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/promptEt">
+
+        <TextView
+            android:id="@+id/generateTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:drawablePadding="@dimen/_10sdp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:text="@string/generate_more"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_11sdp"
+            android:textStyle="bold"
+            app:drawableStartCompat="@drawable/add_ic" />
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

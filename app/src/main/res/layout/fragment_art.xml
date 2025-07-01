@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/aiArtParentScroll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/backgroundColor"
+    tools:context=".ui.ImageFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <EditText
+            android:id="@+id/promptEt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/border_shortcut"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="start"
+            android:hint="@string/enter_prompt"
+            android:includeFontPadding="false"
+            android:inputType="textMultiLine"
+            android:maxHeight="@dimen/_90sdp"
+            android:minHeight="@dimen/_65sdp"
+            android:padding="@dimen/_10sdp"
+            android:text=""
+            android:textColor="@color/textColor"
+            android:textColorHint="@color/gray"
+            android:textCursorDrawable="@null"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/styleRefT"
+            style="@style/textStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:text="@string/select_style"
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/promptEt" />
+
+        <HorizontalScrollView
+            android:id="@+id/stylesView"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_90sdp"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:scrollbars="none"
+            app:layout_constraintTop_toBottomOf="@+id/styleRefT">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:id="@+id/s1"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_style_select">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s1"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/realistic"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s2"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s2"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/anime"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s3"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s3"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/disney"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s4"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s4"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/rpg"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s5"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s5"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/creative"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s6"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s6"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/fantasy"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s7"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s7"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/portrait"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s8"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s8"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/dream_shape"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/s9"
+                    android:layout_width="@dimen/_66sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_marginVertical="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border_art_style">
+
+                    <androidx.constraintlayout.utils.widget.ImageFilterView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_margin="@dimen/_5sdp"
+                        android:elevation="-1dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/s9"
+                        app:roundPercent="0.2" />
+
+                    <TextView
+                        style="@style/textStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom|center_horizontal"
+                        android:layout_marginBottom="@dimen/_6sdp"
+                        android:elevation="1dp"
+                        android:text="@string/cartoon"
+                        android:textColor="@color/textColor"
+                        android:textSize="@dimen/_8sdp" />
+                </FrameLayout>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+
+        <TextView
+            android:id="@+id/sizeRefT"
+            style="@style/textStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:text="@string/select_size"
+            android:textSize="@dimen/_12sdp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/stylesView" />
+
+
+        <LinearLayout
+            android:id="@+id/sizes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@+id/sizeRefT">
+
+            <TextView
+                android:id="@+id/size1024"
+                style="@style/textStyle"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:background="@drawable/border_style_select"
+                android:gravity="center"
+                android:text="Low"
+                android:textSize="@dimen/_9sdp"
+                tools:ignore="MissingConstraints" />
+
+            <TextView
+                android:id="@+id/size512"
+                style="@style/textStyle"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:background="@drawable/border_art_style"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_8sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:text="Medium"
+                android:textSize="@dimen/_9sdp"
+                tools:ignore="MissingConstraints" />
+
+            <TextView
+                android:id="@+id/size256"
+                style="@style/textStyle"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginVertical="@dimen/_5sdp"
+                android:background="@drawable/border_art_style"
+                android:gravity="center"
+                android:paddingHorizontal="@dimen/_8sdp"
+                android:paddingVertical="@dimen/_5sdp"
+                android:text="High"
+                android:textSize="@dimen/_9sdp"
+                tools:ignore="MissingConstraints" />
+        </LinearLayout>
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/generateBtn"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginHorizontal="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_18sdp"
+            app:cardBackgroundColor="@color/buttonColor"
+            app:cardCornerRadius="@dimen/_10sdp"
+            app:cardElevation="@dimen/_2sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/sizes">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="@string/generate"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_11sdp"
+                android:textStyle="bold" />
+
+        </androidx.cardview.widget.CardView>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

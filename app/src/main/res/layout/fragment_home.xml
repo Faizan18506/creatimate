@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/backgroundColor"
+    tools:context="ui.HomeFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/containerCollapsable"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_4sdp"
+        android:background="@color/gray"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/loading_ad_collapsable"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_50sdp"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="center"
+            android:text="@string/loading_ad"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_10sdp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <FrameLayout
+            android:id="@+id/admobContainerCollapsable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/chipsSv"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginHorizontal="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:scrollbars="none"
+        app:layout_constraintTop_toBottomOf="@+id/containerCollapsable">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupFeedback"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            app:selectionRequired="true"
+            app:singleSelection="true">
+
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip1"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:checked="true"
+                android:text="@string/all"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/buttonColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip2"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/office"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip3"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/study"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip4"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/social_media"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip5"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/health"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip6"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/pets"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chip7"
+                style="@style/textStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_40sdp"
+                android:checkable="true"
+                android:text="@string/cooking"
+                android:textColor="@color/textColor"
+                android:textSize="@dimen/_9sdp"
+                app:checkedIconEnabled="false"
+                app:chipBackgroundColor="@color/chipBackgroundColor"
+                app:chipCornerRadius="@dimen/_15sdp" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/tasksRv"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="@dimen/_5sdp"
+        android:layout_marginVertical="@dimen/_4sdp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/chipsSv"
+        app:spanCount="2"
+        tools:listitem="@layout/item_ai_task" />
+</androidx.constraintlayout.widget.ConstraintLayout>
